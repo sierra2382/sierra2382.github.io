@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中韩日产字幕八通_中韩双语字幕站点_国产日韩字幕更新</title>
+<meta name="description" content="中韩日产字幕八通是专注中韩双语字幕的更新站点，提供日韩影视中文字幕与韩语对照字幕，每日更新字幕资源与译制信息。">
+<meta name="keywords" content="中韩日产字幕八通,中韩双语字幕,日韩字幕更新,韩语字幕,字幕资源">
+<meta name="theme-color" content="#0f2f4f">
+<link rel="canonical" href="https://www.zhonghanbato.example/">
+<style>
+:root{
+  --brand:#0f2f4f;
+  --brand-2:#1b6b93;
+  --accent:#e8873a;
+  --accent-soft:#fdf1e6;
+  --ink:#152230;
+  --ink-2:#41566b;
+  --line:#d8e2ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(15,47,79,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(15,47,79,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.12rem;font-weight:700;letter-spacing:.02em;
+  color:#fff;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;
+  background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.site-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  color:#dce8f3;font-size:.92rem;padding:.42rem .7rem;border-radius:9px;
+  transition:background .22s ease,color .22s ease;
+}
+.site-nav a:hover,.site-nav a:focus-visible{
+  background:rgba(255,255,255,.14);color:#fff;text-decoration:none;
+}
+.site-nav a.active{background:var(--accent);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#0f2f4f 0%,#1b6b93 62%,#2a8fb5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,135,58,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:4.2rem 0 4.6rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  background:rgba(255,255,255,.16);padding:.28rem .8rem;border-radius:999px;
+  margin:0 0 1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.85rem);
+  line-height:1.28;margin:0 0 1rem;
+}
+.hero h1 em{font-style:normal;color:#ffd9b2}
+.hero p.lead{
+  font-size:1.02rem;color:#e2eef7;margin:0 0 1.8rem;max-width:40rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  display:inline-block;border-radius:11px;padding:.72rem 1.4rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,135,58,.35)}
+.btn-primary:hover{background:#f09a52;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{
+  display:flex;gap:1.8rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.22);
+  padding-top:1.1rem;
+}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#ffd9b2;line-height:1.3}
+.hero-stats div span{font-size:.82rem;color:#cfe0ee}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 44px rgba(6,20,34,.42);
+  border:1px solid rgba(255,255,255,.28);
+}
+.hero-figure figcaption{
+  font-size:.78rem;padding:.55rem .85rem;background:rgba(9,26,42,.72);color:#d7e7f3;
+}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;color:var(--brand);
+}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-2);background:#e8f2f9;padding:.2rem .7rem;border-radius:999px;
+  margin-bottom:.7rem;
+}
+
+.bg-white{background:var(--card)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e6}
+.card h3{font-size:1.06rem;margin:.6rem 0 .5rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-size:1.15rem;font-weight:700;
+}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.6rem;padding:1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);
+}
+.filter-bar input[type="search"],.filter-bar select{
+  font:inherit;font-size:.92rem;padding:.55rem .8rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);min-width:11rem;
+}
+.filter-bar input[type="search"]{flex:1 1 14rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag-btn{
+  font:inherit;font-size:.85rem;padding:.38rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-count{font-size:.85rem;color:var(--ink-2)}
+
+/* subtitle list */
+.sub-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.sub-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;transition:box-shadow .22s ease,transform .22s ease;
+}
+.sub-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.sub-item h3{font-size:1.02rem;margin:0 0 .45rem;color:var(--brand)}
+.sub-meta{font-size:.79rem;color:var(--ink-2);margin-bottom:.6rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-meta span{background:#eef4f9;padding:.12rem .55rem;border-radius:6px}
+.sub-item p{margin:0 0 .85rem;font-size:.9rem;color:var(--ink-2)}
+.sub-actions{display:flex;gap:.55rem;flex-wrap:wrap}
+.mini{
+  font:inherit;font-size:.82rem;padding:.35rem .8rem;border-radius:9px;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:all .2s ease;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini.liked{background:#fdecec;border-color:#f0b8b8;color:#b4443f}
+.mini.saved{background:#eaf6ef;border-color:#a8d8b9;color:#2c7a4d}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* timeline */
+.timeline{
+  position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;
+  border-left:2px solid var(--line);
+}
+.timeline li{position:relative;margin-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.5rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fdf1e6;
+}
+.timeline time{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.03em}
+.timeline h3{font-size:1rem;margin:.2rem 0 .35rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.15rem;transition:border-color .2s ease;
+}
+details.faq[open]{border-color:var(--brand-2)}
+details.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand);font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--accent);font-weight:700;line-height:1;
+}
+details.faq[open] summary::after{content:"–"}
+details.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* about band */
+.band{
+  background:linear-gradient(120deg,#123a5e,#1d7196);
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.band h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:0 0 .8rem}
+.band p{color:#dbe9f4;font-size:.95rem;margin:0 0 .9rem}
+.band ul{margin:0;padding-left:1.1rem;color:#dbe9f4;font-size:.93rem}
+.band ul li{margin-bottom:.4rem}
+.band-figure{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.3)}
+
+/* footer */
+.site-footer{
+  background:#0c2437;color:#c5d6e5;padding:3rem 0 1.4rem;margin-top:3.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.footer-grid li{margin-bottom:.45rem}
+.footer-grid a{color:#a9c3d8}
+.footer-grid a:hover{color:#fff}
+.footer-about p{font-size:.88rem;color:#9fb9cf}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8da9c0;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr;padding:1.9rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#0f2f4f;border-bottom:1px solid rgba(255,255,255,.15);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.25rem}
+  .site-nav a{display:block;padding:.6rem .7rem}
+  .grid-3,.grid-2,.sub-list{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .filter-bar{padding:.8rem}
+  .filter-bar input[type="search"]{flex:1 1 100%}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中韩日产字幕八通",
+  "alternateName":"中韩日产字幕八通站点",
+  "url":"https://www.zhonghanbato.example/",
+  "description":"中韩日产字幕八通是专注中韩双语字幕的更新站点，提供日韩影视中文字幕与韩语对照字幕，每日更新字幕资源与译制信息。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中韩日产字幕八通",
+    "url":"https://www.zhonghanbato.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">中韩<span>八通</span>字幕</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#serving">字幕服务</a></li>
+        <li><a href="#library">字幕资源库</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#guide">字幕规范</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">中韩双语字幕 · 每日更新</p>
+        <h1 id="hero-title">中韩日产字幕八通 · 让<em>每一句台词</em>都能双语对照</h1>
+        <p class="lead">
+          中韩日产字幕八通专注中韩双语字幕的整理与同步更新，覆盖日韩剧集、纪录片与音乐节目的中文字幕、韩语原文字幕。我们用统一的时间轴规范、术语库与校对流程，让字幕资源清晰、准确、可检索，帮助你更快找到想看的内容。
+        </p>
+        <div class="hero-actions">
+          <a href="#library" class="btn btn-primary">浏览字幕资源库</a>
+          <a href="#guide" class="btn btn-ghost">查看字幕规范</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,600+</strong><span>累计整理字幕条目</span></div>
+          <div><strong>每日</strong><span>双语字幕更新频次</span></div>
+          <div><strong>38 类</strong><span>题材与语言标签</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="影院放映厅内的大银幕画面，用于呈现中韩双语字幕资源的观影场景" width="900" height="600" loading="lazy">
+        <figcaption>中韩双语字幕 · 观影与追剧场景示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="serving" class="bg-white" aria-labelledby="serving-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">字幕服务</span>
+        <h2 id="serving-title">中韩日产字幕八通提供的核心服务</h2>
+        <p>围绕中韩双语字幕，我们把资源整理、术语统一、时间轴校对和检索入口做成可复用的流程，稳定服务每一位需要中韩对照字幕的观众。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">双</div>
+          <h3>双语对照字幕</h3>
+          <p>同一时间轴内并行输出中文译文与韩语原文，保留语气词与敬语层级，适合语言学习与剧情理解。中韩双语字幕是我们的核心产品，每一条都经过二次比对。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">日</div>
+          <h3>每日更新机制</h3>
+          <p>按播出节奏收拢日韩剧集、综艺与纪录片的字幕条目，日产字幕当天整理上线，避免零散寻找。更新日志公开可查，方便你第一时间看到新条目。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">词</div>
+          <h3>术语库与校对</h3>
+          <p>建立人名、地名、专业名词与固定译法词表，减少同一部作品中译名前后不一致的问题。术语库同时对外开放查询，帮助译制爱好者自学。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">时</div>
+          <h3>时间轴精修</h3>
+          <p>针对长句拆行、口播重叠、歌曲歌词等场景做时间轴微调，保证字幕停留足够阅读时间，减少闪屏与错位，适配不同播放端的字号显示。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">检</div>
+          <h3>标签化检索</h3>
+          <p>以题材、语言、年份、角色等维度给字幕条目打标签，配合站内搜索实现快速过滤，方便按主题批量查看中韩字幕资源，而不是逐个翻找。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">规</div>
+          <h3>字幕规范共享</h3>
+          <p>公开我们的排版约定、标点处理与数字换算规则，让有志于中韩字幕译制的读者能按同一标准上手，也让资源库保持长期可维护。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">字幕资源库</span>
+        <h2 id="library-title">按标签筛选的中韩字幕条目</h2>
+        <p>下面展示的是中韩日产字幕八通近期整理的条目样例，可输入关键词过滤，也可以点击标签快速切换。点赞与收藏状态会在本页即时反馈。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索字幕条目</label>
+        <input type="search" id="searchInput" placeholder="输入剧名、题材或译注关键词" autocomplete="off">
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="韩剧">韩剧</button>
+          <button class="tag-btn" data-tag="日剧">日剧</button>
+          <button class="tag-btn" data-tag="纪录片">纪录片</button>
+          <button class="tag-btn" data-tag="综艺">综艺</button>
+          <button class="tag-btn" data-tag="歌词">歌词</button>
+        </div>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+
+      <div class="sub-list" id="subList">
+        <article class="sub-item" data-tag="韩剧" data-keywords="首尔 咖啡 四季 都市 职场 中韩字幕">
+          <h3>《首尔四季咖啡》第 12 集 中韩对照字幕</h3>
+          <div class="sub-meta"><span>韩剧</span><span>都市职场</span><span>双语对照</span><span>42 分钟</span></div>
+          <p>以咖啡店创业为主线，台词密度高、口语化程度强。本条目对敬语和半语做了标注，常见饮品名保留韩语原文，方便对照记忆。</p>
+          <div class="sub-actions">
+            <button class="mini like-btn" type="button">♡ 点赞 <b>128</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+            <button class="mini copy-btn" type="button" data-copy="中韩日产字幕八通 - 首尔四季咖啡 第12集 中韩对照字幕">复制链接</button>
+          </div>
+        </article>
+
+        <article class="sub-item" data-tag="日剧" data-keywords="东京 电车 通勤 日常 治愈 中韩字幕">
+          <h3>《东京通勤电车》全集 中韩双语字幕</h3>
+          <div class="sub-meta"><span>日剧</span><span>日常治愈</span><span>双语对照</span><span>10 集</span></div>
+          <p>讲述职场新人从站台到办公室的十段日常。本条目统一了站名与线路名的译法，并在片尾附上日语拟声词的处理说明，供译制参考。</p>
+          <div class="sub-actions">
+            <button class="mini like-btn" type="button">♡ 点赞 <b>96</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+            <button class="mini copy-btn" type="button" data-copy="中韩日产字幕八通 - 东京通勤电车 全集 中韩双语字幕">复制链接</button>
+          </div>
+        </article>
+
+        <article class="sub-item" data-tag="纪录片" data-keywords="海浪 岛屿 海洋 生态 解说 中韩字幕">
+          <h3>《海浪与岛屿》海洋纪录片 中韩字幕版</h3>
+          <div class="sub-meta"><span>纪录片</span><span>自然生态</span><span>解说体</span><span>6 集</span></div>
+          <p>解说词节奏舒缓、专业词汇较多。本条目建立海洋生物译名词表，并对长句做了合理拆行，保证中韩双语在同屏时仍具备可读性。</p>
+          <div class="sub-actions">
+            <button class="mini like-btn" type="button">♡ 点赞 <b>74</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+            <button class="mini copy-btn" type="button" data-copy="中韩日产字幕八通 - 海浪与岛屿 海洋纪录片 中韩字幕版">复制链接</button>
+          </div>
+        </article>
+
+        <article class="sub-item" data-tag="综艺" data-keywords="厨房 料理 街头 美食 综艺 中韩字幕">
+          <h3>《厨房里的街头》美食综艺 中韩字幕</h3>
+          <div class="sub-meta"><span>综艺</span><span>美食料理</span><span>花字标注</span><span>12 期</span></div>
+          <p>大量厨房术语与方言口音交织。本条目对菜名采用“常用译名＋韩语原文”的方式，并对字幕花字单独排版，避免与对白混淆。</p>
+          <div class="sub-actions">
+            <button class="mini like-btn" type="button">♡ 点赞 <b>153</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+            <button class="mini copy-btn" type="button" data-copy="中韩日产字幕八通 - 厨房里的街头 美食综艺 中韩字幕">复制链接</button>
+          </div>
+        </article>
+
+        <article class="sub-item" data-tag="歌词" data-keywords="夜行列车 音乐 歌词 押韵 中韩字幕">
+          <h3>《夜行列车》音乐节目 歌词中韩字幕</h3>
+          <div class="sub-meta"><span>歌词</span><span>音乐现场</span><span>逐句对齐</span><span>18 首</span></div>
+          <p>现场演唱部分歌词需要同时兼顾节奏与语义。本条目采用逐句对齐方式，保留重复段落，并在注释中说明押韵取舍的原则。</p>
+          <div class="sub-actions">
+            <button class="mini like-btn" type="button">♡ 点赞 <b>201</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+            <button class="mini copy-btn" type="button" data-copy="中韩日产字幕八通 - 夜行列车 音乐节目 歌词中韩字幕">复制链接</button>
+          </div>
+        </article>
+
+        <article class="sub-item" data-tag="韩剧" data-keywords="白昼 档案 悬疑 推理 中韩字幕">
+          <h3>《白昼档案》悬疑剧 中韩双语字幕</h3>
+          <div class="sub-meta"><span>韩剧</span><span>悬疑推理</span><span>双语对照</span><span>16 集</span></div>
+          <p>线索型台词多、时间跳跃频繁。本条目为关键线索句加上译注标记，并对闪回段落的时间轴做独立校准，减少理解断层。</p>
+          <div class="sub-actions">
+            <button class="mini like-btn" type="button">♡ 点赞 <b>117</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+            <button class="mini copy-btn" type="button" data-copy="中韩日产字幕八通 - 白昼档案 悬疑剧 中韩双语字幕">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" class="bg-white" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">更新动态</span>
+        <h2 id="timeline-title">近期字幕更新与译制动态</h2>
+        <p>中韩日产字幕八通保持按日更新，以下为近期条目发布与规范调整的记录，便于你追踪条目进度与译法变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季档韩剧双语字幕批量上线</h3>
+          <p>本日集中整理了五部冬季档韩剧的前两集中韩对照字幕，统一了人物称谓表，并新增“敬语层级”标记，方便在查看字幕时快速分辨说话人与对方的关系。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>日剧通勤题材时间轴复校完成</h3>
+          <p>针对站名与线路名出现频繁的条目，重新校准了长句拆行节点，修正了此前因语速变化造成的半秒偏移，使中韩双语字幕在连续对白中更整齐。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>海洋与自然类纪录片术语库扩充</h3>
+          <p>术语库新增约四百条海洋生物与地理名词译法，并同步到对应纪录片条目。对于存在多种常见译名的词汇，统一采用“常用译名＋原文”的并列写法。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>歌词字幕押韵处理规则发布</h3>
+          <p>发布音乐节目歌词字幕的处理说明，明确语义优先、节奏次之、押韵可视情况取舍的原则，并为重复段落提供可复用模板，减少重复劳动。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-02">2026 年 11 月 2 日</time>
+          <h3>资源库标签体系调整</h3>
+          <p>新增“花字标注”“译注标记”等检索标签，同时对部分旧标签做合并处理，让中韩字幕资源在题材与制作方式两个维度上都能被准确检索。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">字幕规范</span>
+        <h2 id="guide-title">我们如何保证中韩字幕的准确与可读</h2>
+        <p>字幕不是把台词逐字翻过去，而是在有限时间里完成信息传递。中韩日产字幕八通把这份工作拆成可检查的步骤。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、原文核对优先</h3>
+          <p>在处理中韩双语字幕时，先还原清晰的原文台词，再进入翻译环节。听不清的句子标记待确认，不凭上下文硬补，避免错误在后续流程中被放大。</p>
+        </article>
+        <article class="card">
+          <h3>二、译法统一与术语表</h3>
+          <p>同一部作品的专名、称谓、固定表达全部写入术语表，跨集复用。遇到新词先判断是否已有通行译名，没有则记录取舍理由，方便后续修订。</p>
+        </article>
+        <article class="card">
+          <h3>三、时间轴与阅读节奏</h3>
+          <p>依据画面节奏和语速设定字幕停留时长，长句按语义断点拆行，中韩双语同屏时控制每行字数，避免观众在两行之间来回跳动。</p>
+        </article>
+        <article class="card">
+          <h3>四、二次校对与反馈</h3>
+          <p>条目上线前由第二人复核标点、数字、专名与错别字，并检查错位与覆盖问题。上线后保留反馈入口，修订记录可追溯，让字幕资源持续变好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于中韩字幕的常见疑问</h2>
+        <p>点击问题即可展开回答，以下内容覆盖双语字幕的使用方式、更新节奏与译法差异等问题。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>中韩双语字幕和只带中文字幕有什么区别？</summary>
+          <p>双语字幕在同一时间轴内并行呈现中文译文与韩语原文，既方便理解剧情，也方便对照语言细节。中韩日产字幕八通在双语条目中会尽量保留敬语层级与语气词，让语言特征不被翻译磨平。</p>
+        </details>
+        <details class="faq">
+          <summary>字幕多久更新一次？</summary>
+          <p>我们按播出节奏更新，日产字幕原则上当天收录整理，剧集类条目通常在播出后不久即可查看。更新动态栏目会记录每个阶段的整理进度，方便你判断条目是否已上线。</p>
+        </details>
+        <details class="faq">
+          <summary>为什么同一句台词在不同条目里译法不同？</summary>
+          <p>不同作品的语境、人物关系与表达习惯不同，直译与意译的取舍也会有差别。我们在单部作品内部保持术语与称谓一致，同时把取舍理由写入译注，便于对照理解。</p>
+        </details>
+        <details class="faq">
+          <summary>可以只查看韩语原文字幕吗？</summary>
+          <p>可以。资源库中部分条目提供纯原文与双语两个版本，你可以按需选择。标签体系中的“双语对照”“单一原文”会帮助你在筛选时区分，不必逐个打开确认。</p>
+        </details>
+        <details class="faq">
+          <summary>字幕里的译注标记是什么？</summary>
+          <p>译注标记用于提示观众这里存在省略、双关、文化背景或特殊称谓，需要额外说明才能完整理解。它不等同于花字，通常以行末标记配合条目说明呈现。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="about-title">关于中韩日产字幕八通</h2>
+          <p>中韩日产字幕八通是一个以中韩双语字幕为核心的字幕资源站点，内容围绕日韩影视、纪录片、音乐节目与综艺展开，通过规范化的整理流程与标签化检索，把零散的字幕信息变成可查找、可对照、可长期使用的资源。</p>
+          <p>我们相信字幕质量来自细节：一句台词的到位，一个称谓的准确，一次时间轴的微调。站点内容由固定流程维护，术语库与规范文档同步开放，欢迎译制爱好者一起关注字幕资源的长期建设。</p>
+          <ul>
+            <li>内容聚焦：中韩双语字幕、日产字幕更新与译制规范</li>
+            <li>检索方式：关键词搜索＋多标签过滤，结果即时反馈</li>
+            <li>质量保障：术语表统一、二次校对、修订记录可查</li>
+            <li>互动体验：点赞、收藏、复制链接与页面内快速返回</li>
+          </ul>
+        </div>
+        <figure class="band-figure">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="书桌上的笔记本与笔，象征中韩双语字幕的翻译整理与校对工作" width="800" height="560" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>中韩日产字幕八通</h4>
+        <p>专注中韩双语字幕整理与每日更新，提供日韩影视、纪录片、综艺与音乐节目的中文字幕及韩语对照字幕资源，持续完善译制规范与检索体验。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#serving">字幕服务</a></li>
+          <li><a href="#library">字幕资源库</a></li>
+          <li><a href="#timeline">更新动态</a></li>
+          <li><a href="#guide">字幕规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#library">中韩双语字幕</a></li>
+          <li><a href="#library">日剧字幕更新</a></li>
+          <li><a href="#library">韩剧对照字幕</a></li>
+          <li><a href="#library">歌词中韩字幕</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中韩日产字幕八通 · 中韩双语字幕资源站点</span>
+      <span>内容持续更新中 · 页面最后整理：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.sub-item'));
+  var resultCount = document.getElementById('resultCount');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tag = item.getAttribute('data-tag');
+      var kw = item.getAttribute('data-keywords') || '';
+      var text = (item.textContent + ' ' + kw).toLowerCase();
+      var okTag = (activeTag === 'all') || (tag === activeTag);
+      var okQuery = (!q) || text.indexOf(q) !== -1;
+      var show = okTag && okQuery;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 条结果';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseInt(b.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent = num - 1;
+        btn.innerHTML = '♡ 点赞 <b>' + (num - 1) + '</b>';
+      } else {
+        btn.classList.add('liked');
+        b.textContent = num + 1;
+        btn.innerHTML = '♥ 已赞 <b>' + (num + 1) + '</b>';
+        showToast('感谢点赞，这条字幕已被记录');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，稍后可在此查看状态');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      function done(){ showToast('链接已复制：' + text.slice(0, 18) + '…'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch(err){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
