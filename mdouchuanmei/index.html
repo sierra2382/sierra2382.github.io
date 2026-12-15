@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>m豆传媒mv_原创音乐短片_青年视觉影像创作</title>
+<meta name="description" content="m豆传媒mv专注原创音乐短片与青年视觉影像创作，提供歌曲mv拍摄、概念短片、艺人影像企划与后期调色一站式服务，团队覆盖多城。">
+<meta name="keywords" content="m豆传媒mv,音乐短片,原创mv拍摄,青年视觉影像,歌曲mv制作">
+<meta name="author" content="m豆传媒mv">
+<meta property="og:title" content="m豆传媒mv_原创音乐短片_青年视觉影像创作">
+<meta property="og:description" content="m豆传媒mv专注原创音乐短片与青年视觉影像创作，覆盖拍摄、企划、后期调色全流程。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.mdoumedia-mv.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "m豆传媒mv",
+  "alternateName": "m豆传媒音乐短片工作室",
+  "description": "m豆传媒mv是专注原创音乐短片与青年视觉影像创作的影像团队，提供歌曲mv拍摄、概念短片、艺人影像企划与后期调色服务。",
+  "url": "https://www.mdoumedia-mv.example/",
+  "logo": "https://www.mdoumedia-mv.example/logo.png",
+  "foundingDate": "2018-05-16",
+  "areaServed": ["上海","杭州","成都","广州","北京"],
+  "knowsAbout": ["音乐短片","原创mv拍摄","青年视觉影像","后期调色","艺人影像企划"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "合作咨询",
+    "email": "hello@mdoumedia-mv.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b5cff;
+  --brand-deep:#1a3fb8;
+  --accent:#ff7a45;
+  --ink:#101828;
+  --ink-soft:#475467;
+  --line:#dfe4f0;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(24,43,102,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink);}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#7aa2ff);
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(43,92,255,.35);
+}
+.logo span.kw{color:var(--brand);}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;color:var(--ink);
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap;align-items:center;margin-left:auto;}
+.nav a{
+  padding:.5rem .82rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef2ff;color:var(--brand-deep);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 130% at 78% 10%,#e8edff 0%,#f5f7fd 55%,#fdf6f1 100%);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-deep);background:#e5ebff;border-radius:999px;padding:.3rem .85rem;margin-bottom:.9rem;
+}
+.hero h1{margin:.2rem 0 .9rem;font-size:clamp(1.85rem,1.3rem + 2.2vw,3rem);line-height:1.25;letter-spacing:-.5px;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-soft);font-size:1.03rem;margin:0 0 1.5rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  padding:.78rem 1.5rem;border-radius:11px;font-size:.97rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(43,92,255,.32);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid #ccd6f6;}
+.btn-ghost:hover{background:#eef2ff;transform:translateY(-2px);text-decoration:none;}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #dfe6fb;background:#fff;}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .9rem;border-top:1px solid var(--line);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft);}
+
+/* section basics */
+section{scroll-margin-top:76px;}
+.section-head{max-width:46rem;margin:0 0 2rem;}
+.section-head .kicker{font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;}
+.section-head h2{margin:.35rem 0 .7rem;font-size:clamp(1.4rem,1.1rem + 1.2vw,2.05rem);line-height:1.3;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.block{padding:clamp(2.4rem,5vw,4rem) 0;}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d0f7;}
+.card h3{margin:.1rem 0 .6rem;font-size:1.1rem;}
+.card p{color:var(--ink-soft);margin:0 0 .9rem;font-size:.95rem;}
+.card .tagline{font-size:.78rem;font-weight:700;color:var(--brand-deep);background:#eaf0ff;border-radius:8px;padding:.2rem .6rem;align-self:flex-start;margin-bottom:.7rem;}
+.card-media{border-radius:10px;overflow:hidden;margin:-.2rem -.2rem 1rem;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.04);}
+
+/* works filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.9rem;cursor:pointer;font-family:inherit;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;font-family:inherit;
+  font-size:.92rem;min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa4bb;}
+.search-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;min-height:1.2em;}
+.empty-state{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* works card interactions */
+.work-card{position:relative;}
+.work-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.9rem;border-top:1px solid #eef1f8;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.36rem .72rem;
+  font-size:.84rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);display:inline-flex;
+  align-items:center;gap:.35rem;transition:all .16s;font-weight:600;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:#fff0eb;border-color:#ffb59a;color:#c2410c;}
+.act.saved{background:#eaf0ff;border-color:#a9bdf5;color:var(--brand-deep);}
+.work-meta{font-size:.82rem;color:#8a94ab;margin:0 0 .7rem;}
+
+/* process steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.1em;display:block;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;margin:0 0 .5rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* highlights split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem;}
+.checklist li{padding-left:1.9rem;position:relative;color:var(--ink-soft);font-size:.96rem;}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:#e6edff;color:var(--brand-deep);display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* news list */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;display:grid;grid-template-columns:7.5rem 1fr;gap:1.1rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c3d0f7;box-shadow:var(--shadow);}
+.news-date{font-size:.82rem;color:var(--brand-deep);font-weight:700;letter-spacing:.02em;}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem;}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* faq */
+.faq{display:grid;gap:.8rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.2rem 1.2rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#c3d0f7;box-shadow:0 6px 20px rgba(24,43,102,.06);}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:700;font-size:1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"+";flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:#eef2ff;color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;transition:transform .2s;
+}
+.faq details[open] summary::after{content:"−";transform:rotate(180deg);}
+.faq .answer{padding:0 0 1rem;color:var(--ink-soft);font-size:.95rem;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#1f3fd1,#2b5cff 55%,#4f7dff);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 40px rgba(31,63,209,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,1rem + 1.2vw,1.9rem);color:#fff;}
+.cta-band p{margin:0;color:#dbe4ff;font-size:.97rem;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.cta-band .btn-primary:hover{background:#e8eeff;color:var(--brand-deep);}
+
+/* footer */
+.site-footer{background:#0f1a3c;color:#a9b6da;padding:clamp(2.4rem,4vw,3.4rem) 0 1.6rem;margin-top:clamp(2rem,4vw,3rem);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem;}
+.site-footer a{color:#a9b6da;}
+.site-footer a:hover{color:#fff;}
+.footer-brand p{font-size:.9rem;line-height:1.8;margin:.6rem 0 0;max-width:22rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#101828;color:#fff;padding:.7rem 1.3rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,40,.55);display:none;z-index:110;
+  align-items:center;justify-content:center;padding:1.2rem;backdrop-filter:blur(2px);
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin:0 0 .5rem;font-size:1.15rem;}
+.modal p{color:var(--ink-soft);font-size:.93rem;margin:0 0 1.1rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+.modal input[type=text],.modal input[type=email]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;
+  font-family:inherit;font-size:.95rem;margin-bottom:.8rem;color:var(--ink);
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  display:grid;place-items:center;font-size:1.1rem;box-shadow:var(--shadow);z-index:90;
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+}
+.back-top.show{opacity:1;visibility:visible;}
+.back-top:hover{transform:translateY(-3px);background:#eef2ff;}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;margin:0;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;gap:.4rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="m豆传媒mv 首页">
+      <span class="logo-mark" aria-hidden="true">m</span>
+      <span class="kw">m豆传媒mv</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#works">代表作品</a>
+      <a href="#services">服务内容</a>
+      <a href="#process">制作流程</a>
+      <a href="#news">影像资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创音乐短片 · 青年视觉影像</span>
+        <h1>m豆传媒mv，把一首歌拍成<em>能被记住的画面</em></h1>
+        <p class="lead">m豆传媒mv是一支专注歌曲音乐短片创作的影像团队。从概念企划、分镜脚本到实景拍摄与后期调色，我们用克制的镜头语言，为独立音乐人、新锐艺人与品牌音乐企划提供完整的mv制作方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览代表作品</a>
+          <a class="btn btn-ghost" href="#contact">预约合作沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>260+</strong><span>已交付音乐短片</span></div>
+          <div><strong>7年</strong><span>影像创作经验</span></div>
+          <div><strong>12城</strong><span>实景拍摄网络</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=1100&q=70" width="1100" height="760" alt="m豆传媒mv团队在摄影棚内布光拍摄原创音乐短片现场" loading="eager" decoding="async">
+        <figcaption>棚拍现场：m豆传媒mv导演组与灯光组在调试主光，为歌曲mv搭建情绪基调。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About m豆传媒mv</span>
+        <h2>我们相信，音乐短片的胜负在镜头之外</h2>
+        <p>m豆传媒mv成立于2018年，最初只是一间在旧厂房里工作的三人小组。七年间，我们把工作室从单一拍摄间扩展为具备企划、美术、摄影、后期完整班底的影像团队，但判断标准始终没有变：一支mv是否让人愿意反复打开，取决于它讲清了什么，而不只是拍得多漂亮。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1000&q=70" width="1000" height="700" alt="m豆传媒mv音乐短片拍摄中的舞台灯光与氛围画面" loading="lazy" decoding="async">
+        </figure>
+        <div>
+          <h3>以歌曲为原点，而不是以设备为原点</h3>
+          <p>每接到一个音乐短片项目，m豆传媒mv的第一步不是讨论用哪台机器，而是把歌词、编曲层次和情绪曲线拆开来看：副歌要从哪个画面开始推高，间奏需要留白还是加快剪辑，主唱的眼神该在第几秒被特写。这套方法让我们的mv制作流程更慢一点，但成片更耐看。</p>
+          <ul class="checklist">
+            <li>原创音乐短片企划与分镜脚本，支持从零搭建故事线</li>
+            <li>歌曲mv拍摄执行，含选景、美术置景与演员协调</li>
+            <li>艺人影像企划，覆盖宣传预告、花絮与竖版切片</li>
+            <li>后期调色与成片交付，提供多平台比例版本</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="works" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2>代表作品：m豆传媒mv近期音乐短片精选</h2>
+        <p>下面这些原创mv来自不同曲风与题材。可以按类型筛选，也可以直接搜索歌名或艺人名，快速定位你关心的影像风格。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="pop" aria-pressed="false">流行</button>
+        <button class="chip" data-filter="rock" aria-pressed="false">摇滚</button>
+        <button class="chip" data-filter="folk" aria-pressed="false">民谣</button>
+        <button class="chip" data-filter="concept" aria-pressed="false">概念短片</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索作品或艺人…" aria-label="搜索音乐短片作品">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="workGrid">
+
+        <article class="card work-card" data-type="pop" data-key="夏日回声 林栖 流行 音乐短片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="流行音乐短片夏日回声的黄昏天台拍摄画面" loading="lazy" decoding="async">
+          </div>
+          <span class="tagline">流行 · 4分12秒</span>
+          <h3>《夏日回声》林栖</h3>
+          <p class="work-meta">导演：陈屿 · 2026.09 发布</p>
+          <p>m豆传媒mv把整支短片放在一座即将拆除的天台上，用黄昏的侧逆光接住主唱的呼吸，副歌部分以手持跟拍穿过晒衣绳，形成轻盈又略带失落的夏日质感。</p>
+          <div class="work-actions">
+            <button class="act like-btn" data-count="128">♡ <span>128</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.mdoumedia-mv.example/works/summer-echo">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-type="rock" data-key="铁轨以南 白噪音计划 摇滚 音乐短片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="摇滚音乐短片铁轨以南在废弃车库舞台的拍摄场景" loading="lazy" decoding="async">
+          </div>
+          <span class="tagline">摇滚 · 3分48秒</span>
+          <h3>《铁轨以南》白噪音计划</h3>
+          <p class="work-meta">导演：苏寂 · 2026.07 发布</p>
+          <p>拍摄团队在一座废弃车库里搭建了四组交叉光源，低频段用硬切剪辑贴合军鼓，鼓手手背上留下的汗渍被保留进成片。mv制作的关键在于让乐队性能成为画面主体，而不是被花哨转场抢走注意力。</p>
+          <div class="work-actions">
+            <button class="act like-btn" data-count="96">♡ <span>96</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.mdoumedia-mv.example/works/south-of-rail">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-type="folk" data-key="候鸟来信 周听澜 民谣 音乐短片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="民谣音乐短片候鸟来信在清晨田野间的拍摄画面" loading="lazy" decoding="async">
+          </div>
+          <span class="tagline">民谣 · 4分35秒</span>
+          <h3>《候鸟来信》周听澜</h3>
+          <p class="work-meta">导演：何岑 · 2026.05 发布</p>
+          <p>为了拍清晨五点的雾，m豆传媒mv摄影组在乡间等了三个早上。整支音乐短片只有两段歌词配了人物出镜，其余交给空镜与手写信特写，把民谣的叙述感留给观众自己补全。</p>
+          <div class="work-actions">
+            <button class="act like-btn" data-count="174">♡ <span>174</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.mdoumedia-mv.example/works/migratory-letter">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-type="concept" data-key="玻璃房间 视觉概念 音乐短片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="概念音乐短片玻璃房间的暗调灯光与玻璃装置画面" loading="lazy" decoding="async">
+          </div>
+          <span class="tagline">概念短片 · 5分02秒</span>
+          <h3>《玻璃房间》视觉概念企划</h3>
+          <p class="work-meta">导演：陈屿 · 2026.03 发布</p>
+          <p>这是一支没有明确主唱的原创影像企划，用八组玻璃装置与镜面反射构建立体空间。m豆传媒mv在后期调色中压掉高饱和，只保留青与橙两条线索，让画面在无歌词的段落依然保持前进感。</p>
+          <div class="work-actions">
+            <button class="act like-btn" data-count="211">♡ <span>211</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.mdoumedia-mv.example/works/glass-room">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-type="pop" data-key="零点便利店 苏未晚 流行 音乐短片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516569422572-d9e0cb9e0dd2?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="流行音乐短片零点便利店的夜间街景拍摄现场" loading="lazy" decoding="async">
+          </div>
+          <span class="tagline">流行 · 3分30秒</span>
+          <h3>《零点便利店》苏未晚</h3>
+          <p class="work-meta">导演：苏寂 · 2025.12 发布</p>
+          <p>整支mv拍摄只用了两间店铺与一条小巷，靠灯管更换与镜头焦段变化制造时间流动。m豆传媒mv把艺人影像企划的竖版切片同步完成，方便在不同平台上以不同比例呈现同一首歌的情绪。</p>
+          <div class="work-actions">
+            <button class="act like-btn" data-count="58">♡ <span>58</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.mdoumedia-mv.example/works/midnight-store">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-type="rock" data-key="回声走廊 灰色频段 摇滚 音乐短片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="摇滚音乐短片回声走廊的现场演出热力画面" loading="lazy" decoding="async">
+          </div>
+          <span class="tagline">摇滚 · 4分06秒</span>
+          <h3>《回声走廊》灰色频段</h3>
+          <p class="work-meta">导演：何岑 · 2025.10 发布</p>
+          <p>拍摄日期压在巡演两站之间，m豆传媒mv用一天半完成场景搭建与全部机位拍摄。成片里三段快速切镜全部来自同一次彩排，保留了现场冲动，这也是原创mv拍摄最难复刻的部分。</p>
+          <div class="work-actions">
+            <button class="act like-btn" data-count="143">♡ <span>143</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.mdoumedia-mv.example/works/echo-corridor">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <p class="empty-state" id="emptyState" hidden>没有匹配的音乐短片，试着换一个歌名或艺人关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Services</span>
+        <h2>服务内容：从一首歌到一支成片</h2>
+        <p>m豆传媒mv按项目规模提供分项服务，也可以整包承接。以下四类是我们最常被咨询的方向。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tagline">01 · 原创mv拍摄</span>
+          <h3>歌曲音乐短片全案制作</h3>
+          <p>适合独立音乐人、乐队与新锐艺人。从歌曲结构分析开始，确定叙事方式与视觉关键词，再进入分镜、选角、选景与实拍。我们会在拍摄前给出一版画面参考集，让艺人在开拍前就知道成片大概长什么样。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">02 · 概念短片</span>
+          <h3>无叙事影像企划与视觉实验</h3>
+          <p>当一首歌没有明确故事线，或品牌需要一段以音乐驱动的形象片时，概念短片是更合适的解法。m豆传媒mv会围绕一个核心视觉母题做延展，用装置、光影、材质与动作构成画面节奏，让音乐本身承担叙事。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">03 · 艺人影像</span>
+          <h3>宣传预告、花絮与竖版切片</h3>
+          <p>一支主片之外，艺人往往还需要不同长度的物料。m豆传媒mv在拍摄期同步安排花絮机位与竖构图机位，后期统一调色后输出横竖多版本，减少二次拍摄成本，也保证不同平台的视觉统一。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">04 · 后期调色</span>
+          <h3>调色、剪辑与声音整合</h3>
+          <p>调色是音乐短片情绪的最后一道关口。我们的后期组会按歌曲段落分配反差与饱和度，主歌克制、副歌释放；同时处理剪辑点与节拍的对位，让画面切换落在鼓点与呼吸之间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="process" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2>制作流程：四个阶段，一次到底</h2>
+        <p>m豆传媒mv的项目流程尽量前置沟通，把可能返工的问题消化在开机之前。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求对焦</h3>
+          <p>听歌、聊想法、确认用途与时长，确定是叙事型还是概念型音乐短片，并给出预算区间与档期建议。</p>
+        </div>
+        <div class="step">
+          <h3>企划分镜</h3>
+          <p>输出创意阐述、分镜脚本、画面参考集与拍摄清单，同步完成选景、演员与美术方案确认。</p>
+        </div>
+        <div class="step">
+          <h3>实景拍摄</h3>
+          <p>摄影、灯光、美术与导演组按分镜执行，现场配备监看与随时备份，重要镜头预留补拍时间。</p>
+        </div>
+        <div class="step">
+          <h3>后期交付</h3>
+          <p>粗剪确认节奏，精剪对齐节拍，调色统一影调，最后输出主片、预告与竖版切片等物料。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2>影像资讯：m豆传媒mv的拍摄手记与行业观察</h2>
+        <p>我们把项目里踩过的坑和想明白的事写下来，供正在筹备音乐短片的朋友参考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026.11.18</div>
+          <div>
+            <h3>为什么原创mv拍摄要先定副歌，再定开头</h3>
+            <p>很多项目习惯从第一句歌词开始构思，结果拍完发现最贵的篇幅放在信息量最少的段落。m豆传媒mv通常先锁定副歌的画面高潮，再反推主歌需要铺垫哪些信息，这样剪辑时整支音乐短片的推进会更干净。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.10.09</div>
+          <div>
+            <h3>竖版切片不是把横画面裁一刀</h3>
+            <p>同一首歌在横屏与竖屏上需要不同的构图重心。我们的做法是在拍摄现场就安排竖构图机位，把人物与光源放在画面中线附近，后期只做轻微调整，避免裁切后主体贴边、留白失衡。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.08.27</div>
+          <div>
+            <h3>音乐短片调色里最常见的两个问题</h3>
+            <p>一是高光溢出导致人物面部失去层次，二是全片只用一个影调，让副歌与主歌之间没有区分。后期组会先按段落做影调设计，再统一整体风格，保证画面有起伏但不跳戏。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.07.06</div>
+          <div>
+            <h3>小预算音乐短片的三条可用策略</h3>
+            <p>场地成本压缩、演员数量精简、镜头焦段统一，是控制预算时最有效的三条路径。减少场景切换后，美术与灯光的复用率提高，画面反而更集中，这也是不少新锐艺人第一次拍摄mv的真实选择。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题：关于音乐短片合作的十个疑问</h2>
+        <p>点击下方问题即可展开查看详细回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>一支m豆传媒mv制作的音乐短片大概需要多少预算？</summary>
+          <div class="answer">预算主要取决于场地数量、演员规模与后期复杂度。单场景、双人出镜的音乐短片属于基础档；多场景、需要置景与大量演员的叙事型项目会明显上升。我们会在需求对焦阶段给出分项报价，方便按优先级取舍。</div>
+        </details>
+        <details>
+          <summary>从确认合作到拿到成片，一般要多久？</summary>
+          <div class="answer">常规项目周期约四到六周：前期企划与分镜一周，筹备与选景一周，拍摄一到两天，后期剪辑调色两到三周。如果档期紧张，也可以做加急方案，但会相应调整拍摄规模。</div>
+        </details>
+        <details>
+          <summary>还没有完整的创意，只有一首歌，可以合作吗？</summary>
+          <div class="answer">可以，而且这是很常见的情况。m豆传媒mv的企划组会从歌词与编曲入手，提炼两到三个方向供选择，再细化成可执行的分镜脚本，不需要你提前准备好完整故事。</div>
+        </details>
+        <details>
+          <summary>歌曲已经发行了，还能再拍mv吗？</summary>
+          <div class="answer">完全可以。发行后再制作的音乐短片常用于二次传播或巡演物料，节奏上我们会更侧重可拆分的片段设计，方便在短平台反复使用。</div>
+        </details>
+        <details>
+          <summary>拍摄地点可以跨城市吗？</summary>
+          <div class="answer">可以。m豆传媒mv在十二个城市有固定协作的制片资源，跨城项目需要预留集结与勘察时间，我们会在报价中单独列出差旅与本地执行费用。</div>
+        </details>
+        <details>
+          <summary>交付物料包含哪些版本？</summary>
+          <div class="answer">默认交付横屏主片、十五秒预告与竖版切片各一版，调色统一。如果需要更多时长的剪辑版本或字幕版、无字幕版，可以在后期阶段追加。</div>
+        </details>
+        <details>
+          <summary>拍摄现场需要艺人准备什么？</summary>
+          <div class="answer">主要需要提前确认服装与妆造方向，并熟悉需要出镜的段落。对嘴段落我们会提供剪辑后的参考音轨，方便现场对齐节奏，减少后期返工。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把下一首歌交给我们，拍成一支完整的音乐短片</h2>
+          <p>留下项目基本信息，m豆传媒mv企划组会在两个工作日内回复，附上方向建议与报价区间。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="openContact">发起合作咨询</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>m豆传媒mv</h3>
+        <p>专注原创音乐短片与青年视觉影像创作。m豆传媒mv提供歌曲mv拍摄、概念短片、艺人影像企划与后期调色服务，服务范围覆盖上海、杭州、成都、广州与北京等地。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#services">服务内容</a></li>
+          <li><a href="#process">制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>影像相关</h3>
+        <ul>
+          <li><a href="#news">拍摄手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#works">原创mv拍摄案例</a></li>
+          <li><a href="#services">后期调色说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：hello@mdoumedia-mv.example</li>
+          <li>工作时间：周一至周六 10:00–19:00</li>
+          <li>工作室：上海 · 杭州 · 成都</li>
+          <li><a href="#contact">合作咨询入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 m豆传媒mv · 音乐短片与视觉影像工作室</span>
+      <span>关键词：m豆传媒mv · 原创音乐短片 · 歌曲mv制作</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="contactModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">合作咨询</h3>
+    <p>请填写简单的项目信息，m豆传媒mv企划组会尽快与你联系。</p>
+    <input type="text" id="contactName" placeholder="你的称呼或艺人名" aria-label="你的称呼或艺人名">
+    <input type="email" id="contactMail" placeholder="联系邮箱" aria-label="联系邮箱">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeContact">取消</button>
+      <button class="btn btn-primary" id="submitContact">提交咨询</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+    });
+    siteNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* ---------- 当前导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 作品筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (currentFilter === 'all') || card.getAttribute('data-type') === currentFilter;
+      var hay = (card.getAttribute('data-key') || '').toLowerCase() + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || hay.indexOf(q) !== -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    if(q){
+      searchHint.textContent = '关于“' + searchInput.value.trim() + '”共找到 ' + visible + ' 支音乐短片。';
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchDebounce = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchDebounce);
+    searchDebounce = setTimeout(applyFilter, 160);
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var url = copyBtn.getAttribute('data-url');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('作品链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('作品链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制链接'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* ---------- 合作咨询弹窗 ---------- */
+  var modal = document.getElementById('contactModal');
+  var openBtn = document.getElementById('openContact');
+  var closeBtn = document.getElementById('closeContact');
+  var submitBtn = document.getElementById('submitContact');
+
+  function openModal(){
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('contactName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  submitBtn.addEventListener('click', function(){
+    var name = document.getElementById('contactName').value.trim();
+    var mail = document.getElementById('contactMail').value.trim();
+    if(!name){ showToast('请先填写称呼或艺人名'); return; }
+    if(!mail || mail.indexOf('@') === -1){ showToast('请填写有效的联系邮箱'); return; }
+    closeModal();
+    showToast('咨询已提交，我们会尽快联系你');
+    document.getElementById('contactName').value = '';
+    document.getElementById('contactMail').value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
